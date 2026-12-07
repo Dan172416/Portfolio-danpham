@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#15191c"/>
+  <circle cx="200" cy="190" r="72" fill="none" stroke="#2f373d" stroke-width="2"/>
+  <path d="M80 420c0-70 54-120 120-120s120 50 120 120" fill="none" stroke="#2f373d" stroke-width="2"/>
+  <text x="200" y="205" text-anchor="middle" font-family="Poppins, Segoe UI, sans-serif" font-size="46" font-weight="700" fill="#2ee88a">DP</text>
+  <text x="200" y="470" text-anchor="middle" font-family="Poppins, Segoe UI, sans-serif" font-size="14" fill="#6c757d">Add your photo: assets/images/profile.jpg</text>
+</svg>

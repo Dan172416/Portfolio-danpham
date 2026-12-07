@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1d2328" stroke-width="1"/></pattern></defs>
+  <rect width="640" height="400" fill="#101316"/><rect width="640" height="400" fill="url(#g)"/>
+  <g fill="none" stroke="#2ee88a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90 290V190l90-70 90 70v100z"/><path d="M155 290v-55h50v55"/>
+    <path d="M330 280l60-40 50 25 60-70 70-50" stroke-width="3"/><path d="M570 145h-30m30 0v30" stroke-width="3"/>
+    <circle cx="330" cy="280" r="6" fill="#101316"/>
+    <circle cx="390" cy="240" r="6" fill="#101316"/>
+    <circle cx="440" cy="265" r="6" fill="#101316"/>
+    <circle cx="500" cy="195" r="6" fill="#101316"/>
+  </g>
+  <text x="40" y="364" font-family="Poppins, Segoe UI, sans-serif" font-size="20" font-weight="600" fill="#f4f6f7">House Price Pipeline</text>
+</svg>

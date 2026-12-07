@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thien Dan Pham | AI &amp; IT Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Thien Dan (Dan) Pham: Master of IT student at Charles Darwin University, working on artificial intelligence, machine learning, data science and web development."
+    />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=3" />
+  </head>
+  <body>
+    <!-- Loading screen (hidden automatically by CSS if JavaScript never runs) -->
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader-inner">
+        <span class="loader-logo">D<span>P</span></span>
+        <span class="loader-bar"><i></i></span>
+      </div>
+    </div>
+
+    <!-- Scroll progress indicator -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- ============================================================
+       SVG ICON SPRITE (outline icons, referenced with <use href="#id">)
+       Kept inline so icons also work when the file is opened directly.
+       ============================================================ -->
+    <svg class="sprite" aria-hidden="true">
+      <defs>
+        <symbol id="i-github" viewBox="0 0 24 24">
+          <path
+            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-6.9A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.8c0 5.4 3.3 6.5 6.4 6.9a3.4 3.4 0 0 0-.9 2.6V22"
+          />
+        </symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24">
+          <path
+            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"
+          />
+          <rect x="2" y="9" width="4" height="12" />
+          <circle cx="4" cy="4" r="2" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24">
+          <rect x="2" y="4" width="20" height="16" rx="2" />
+          <path d="m22 6-10 7L2 6" />
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24">
+          <path
+            d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"
+          />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+          <circle cx="12" cy="10" r="3" />
+        </symbol>
+        <symbol id="i-user" viewBox="0 0 24 24">
+          <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+          <circle cx="12" cy="7" r="4" />
+        </symbol>
+        <symbol id="i-cap" viewBox="0 0 24 24">
+          <path d="M22 10 12 5 2 10l10 5 10-5z" />
+          <path d="M6 12v5c3 2 9 2 12 0v-5" />
+        </symbol>
+        <symbol id="i-brief" viewBox="0 0 24 24">
+          <rect x="2" y="7" width="20" height="14" rx="2" />
+          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+        </symbol>
+        <symbol id="i-download" viewBox="0 0 24 24">
+          <path
+            d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"
+          />
+        </symbol>
+        <symbol id="i-send" viewBox="0 0 24 24">
+          <path d="m22 2-7 20-4-9-9-4 20-7z" />
+          <path d="M22 2 11 13" />
+        </symbol>
+        <symbol id="i-arrow-up" viewBox="0 0 24 24">
+          <path d="M12 19V5M5 12l7-7 7 7" />
+        </symbol>
+        <symbol id="i-external" viewBox="0 0 24 24">
+          <path
+            d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"
+          />
+        </symbol>
+        <symbol id="i-close" viewBox="0 0 24 24">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </symbol>
+        <symbol id="i-code" viewBox="0 0 24 24">
+          <path d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
+        </symbol>
+        <symbol id="i-cpu" viewBox="0 0 24 24">
+          <rect x="4" y="4" width="16" height="16" rx="2" />
+          <rect x="9" y="9" width="6" height="6" />
+          <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+        </symbol>
+        <symbol id="i-layout" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="2" />
+          <path d="M3 9h18M9 21V9" />
+        </symbol>
+        <symbol id="i-tool" viewBox="0 0 24 24">
+          <path
+            d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"
+          />
+        </symbol>
+        <symbol id="i-award" viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="7" />
+          <path d="M8.2 13.9 7 23l5-3 5 3-1.2-9.1" />
+        </symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 8v8M8 12h8" />
+        </symbol>
+        <symbol id="i-target" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" />
+          <circle cx="12" cy="12" r="6" />
+          <circle cx="12" cy="12" r="2" />
+        </symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24">
+          <path
+            d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"
+          />
+        </symbol>
+      </defs>
+    </svg>
+
+    <!-- ============================== NAVIGATION ============================== -->
+    <header class="header" id="header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a href="#home" class="logo" aria-label="Thien Dan Pham, back to top"
+          >Dan<span>.</span></a
+        >
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#resume" class="nav-link">Resume</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li class="nav-indicator" aria-hidden="true"></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="navMenu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ================================ HERO ================================ -->
+      <section class="hero" id="home">
+        <div class="hero-art" aria-hidden="true">
+          <span class="hero-orbit hero-orbit-outer"></span>
+          <span class="hero-orbit hero-orbit-middle"></span>
+          <span class="hero-orbit hero-orbit-inner"></span>
+          <span class="hero-core"></span>
+        </div>
+        <canvas id="particles" aria-hidden="true"></canvas>
+        <div class="container hero-content">
+          <!-- .hero-anim elements play a staggered entrance; --d sets the order -->
+          <p class="hero-hello hero-anim" style="--d: 0">Hello, I'm</p>
+          <h1 class="hero-title" id="heroTitle">Thien Dan Pham</h1>
+          <p class="hero-typed hero-anim" style="--d: 3" aria-live="polite">
+            <span id="typed">Artificial Intelligence Student</span
+            ><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="hero-intro hero-anim" style="--d: 4">
+            Master of Information Technology student at Charles Darwin
+            University with a Bachelor of Accounting. I build machine learning
+            models in Python and PyTorch, analyse data, and develop for the web.
+          </p>
+          <div class="hero-buttons hero-anim" style="--d: 5">
+            <a href="Dan_Pham_Resume.pdf" class="btn btn-primary" download>
+              <svg class="icon"><use href="#i-download" /></svg>Download CV
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <svg class="icon"><use href="#i-send" /></svg>Contact Me
+            </a>
+          </div>
+          <ul
+            class="socials hero-anim"
+            style="--d: 6"
+            aria-label="Social links"
+          >
+            <li>
+              <a
+                href="https://github.com/Dan172416"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+                data-profile="github"
+                ><svg class="icon"><use href="#i-github" /></svg
+              ></a>
+            </li>
+            <li>
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn"
+                data-profile="linkedin"
+                ><svg class="icon"><use href="#i-linkedin" /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="mailto:phamthiendan.3949@gmail.com" aria-label="Email"
+                ><svg class="icon"><use href="#i-mail" /></svg
+              ></a>
+            </li>
+          </ul>
+        </div>
+        <a
+          href="#about"
+          class="scroll-down hero-anim"
+          style="--d: 8"
+          aria-label="Scroll to About section"
+          ><span></span
+        ></a>
+      </section>
+
+      <!-- ================================ ABOUT ================================ -->
+      <section class="section" id="about">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">Get to know me</p>
+            <h2 class="section-title">About <span>Me</span></h2>
+          </header>
+
+          <div class="about-grid">
+            <div class="about-photo reveal-left">
+              <!-- Profile photo: replace assets/images/profile.svg with your own photo (e.g. profile.jpg) and update src -->
+              <div class="photo-float">
+                <img
+                  src="assets/images/profile.svg"
+                  alt="Thien Dan Pham"
+                  width="420"
+                  height="500"
+                />
+              </div>
+            </div>
+
+            <div class="about-info reveal-right">
+              <h3>I'm Dan, an IT student focused on AI and data</h3>
+              <p>
+                I'm currently studying a Master of Information Technology at
+                Charles Darwin University, after completing a Bachelor of
+                Accounting at the University of Greenwich in 2025. My accounting
+                background gives me a careful, detail-oriented approach to data,
+                which I now apply to machine learning and software projects.
+              </p>
+
+              <div class="objective">
+                <svg class="icon"><use href="#i-target" /></svg>
+                <p>
+                  <strong>Career objective:</strong> to start my career as an AI
+                  or data professional through an internship or graduate role,
+                  building reliable models and tools that turn data into useful
+                  decisions.
+                </p>
+              </div>
+
+              <ul class="info-grid">
+                <li><span>Name</span>Thien Dan (Dan) Pham</li>
+                <li><span>Location</span>Stuart Park, Darwin, NT</li>
+                <li><span>Study</span>Master of IT, CDU</li>
+                <li><span>Degree</span>Bachelor of Accounting</li>
+                <li>
+                  <span>Email</span
+                  ><a href="mailto:phamthiendan.3949@gmail.com"
+                    >phamthiendan.3949@gmail.com</a
+                  >
+                </li>
+                <li>
+                  <span>Phone</span><a href="tel:+61468393949">0468 393 949</a>
+                </li>
+              </ul>
+
+              <h4 class="mini-title">Areas of interest</h4>
+              <ul class="chips">
+                <li>Artificial Intelligence</li>
+                <li>Machine Learning</li>
+                <li>Data Science</li>
+                <li>Software Development</li>
+              </ul>
+
+              <!-- Animated counters. Final values are in the HTML so they show without JavaScript;
+                 data-source="projects"/"tech" are recalculated from the PROJECTS list in script.js -->
+              <ul class="stats" data-stagger>
+                <li class="reveal-scale">
+                  <strong class="counter" data-count="2">2</strong
+                  ><span>Current roles</span>
+                </li>
+                <li class="reveal-scale">
+                  <strong class="counter" data-source="projects">7</strong
+                  ><span>Projects built</span>
+                </li>
+                <li class="reveal-scale">
+                  <strong class="counter" data-source="tech">18</strong
+                  ><span>Tools &amp; libraries used</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================ RESUME ================================ -->
+      <section class="section section-alt" id="resume">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">My journey</p>
+            <h2 class="section-title">My <span>Resume</span></h2>
+          </header>
+
+          <div class="resume-grid">
+            <!-- Education -->
+            <div>
+              <h3 class="col-title reveal">
+                <svg class="icon"><use href="#i-cap" /></svg>Education
+              </h3>
+              <ol class="timeline" data-stagger>
+                <li class="t-item reveal-left">
+                  <span class="t-date">Current</span>
+                  <h4>Master of Information Technology</h4>
+                  <p class="t-org">Charles Darwin University, Darwin</p>
+                  <p class="t-label">Relevant coursework</p>
+                  <ul class="t-list">
+                    <li>
+                      HIT140 Foundations of Data Science: group project building
+                      and validating regression models in Python
+                    </li>
+                  </ul>
+                </li>
+                <li class="t-item reveal-left">
+                  <span class="t-date">Completed 2025</span>
+                  <h4>Bachelor of Accounting</h4>
+                  <p class="t-org">University of Greenwich</p>
+                </li>
+              </ol>
+            </div>
+
+            <!-- Experience -->
+            <div>
+              <h3 class="col-title reveal">
+                <svg class="icon"><use href="#i-brief" /></svg>Professional
+                Experience
+              </h3>
+              <ol class="timeline" data-stagger>
+                <li class="t-item reveal-right">
+                  <span class="t-date">Apr 2026 – Present</span>
+                  <h4>Hospitality All-Rounder</h4>
+                  <p class="t-org">Ton's Bistro at Dinah</p>
+                  <ul class="t-list">
+                    <li>
+                      Processed cash and EFTPOS transactions accurately in
+                      accordance with workplace procedures.
+                    </li>
+                    <li>
+                      Counted and balanced cash drawers at the end of shifts to
+                      ensure accurate financial records.
+                    </li>
+                    <li>
+                      Reconciled daily sales against POS reports and identified
+                      payment discrepancies.
+                    </li>
+                    <li>
+                      Processed refunds and payment adjustments in accordance
+                      with company procedures.
+                    </li>
+                    <li>
+                      Operated the POS system and managed takeaway and Uber Eats
+                      orders accurately and on time.
+                    </li>
+                  </ul>
+                </li>
+                <li class="t-item reveal-right">
+                  <span class="t-date">Mar 2026 – Present</span>
+                  <h4>Administrative Assistant</h4>
+                  <p class="t-org">Parap Village Traders Association</p>
+                  <ul class="t-list">
+                    <li>
+                      Developed and maintained Excel spreadsheets to track
+                      payments, outstanding balances and payment status.
+                    </li>
+                    <li>
+                      Collected stall fees from stallholders and maintained
+                      accurate payment records.
+                    </li>
+                    <li>
+                      Recorded stallholder attendance and performed regular data
+                      entry to keep records accurate.
+                    </li>
+                    <li>
+                      Assisted stallholders and visitors with enquiries and
+                      supported daily market operations.
+                    </li>
+                  </ul>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================ SKILLS ================================ -->
+      <section class="section" id="skills">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">What I work with</p>
+            <h2 class="section-title">Technical <span>Skills</span></h2>
+          </header>
+
+          <!-- Animated bars: share of my projects that use each tool, calculated from PROJECTS in script.js -->
+          <div class="usage reveal" id="skillUsage" hidden>
+            <h3 class="usage-title">Most used across my projects</h3>
+            <ul class="usage-list" id="usageList"></ul>
+          </div>
+
+          <!-- Each skill lists where it has been used instead of a self-rated percentage -->
+          <div class="skills-grid" data-stagger>
+            <article class="skill-group reveal-up">
+              <div class="skill-group-head">
+                <svg class="icon"><use href="#i-code" /></svg>
+                <h3>Programming Languages</h3>
+              </div>
+              <ul class="skill-list">
+                <li>
+                  <strong>Python</strong
+                  ><span>ML, deep learning &amp; data analysis projects</span>
+                </li>
+                <li>
+                  <strong>SQL</strong
+                  ><span>Querying and managing relational data</span>
+                </li>
+                <li>
+                  <strong>JavaScript</strong
+                  ><span>Interactive front-end features</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="skill-group reveal-up">
+              <div class="skill-group-head">
+                <svg class="icon"><use href="#i-cpu" /></svg>
+                <h3>AI &amp; Machine Learning</h3>
+              </div>
+              <ul class="skill-list">
+                <li>
+                  <strong>PyTorch</strong
+                  ><span>CIFAR-10 classifier, custom CNN</span>
+                </li>
+                <li>
+                  <strong>Scikit-learn</strong
+                  ><span>Classifier comparison, regression pipelines</span>
+                </li>
+                <li>
+                  <strong>Machine Learning</strong
+                  ><span>Classification, regression, cross-validation</span>
+                </li>
+                <li>
+                  <strong>Deep Learning</strong
+                  ><span>Neural networks &amp; convolutional networks</span>
+                </li>
+                <li>
+                  <strong>Data Analysis</strong
+                  ><span>pandas, NumPy, statsmodels, Matplotlib</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="skill-group reveal-up">
+              <div class="skill-group-head">
+                <svg class="icon"><use href="#i-layout" /></svg>
+                <h3>Web Development</h3>
+              </div>
+              <ul class="skill-list">
+                <li>
+                  <strong>HTML &amp; CSS</strong
+                  ><span>Responsive layouts with Flexbox &amp; Grid</span>
+                </li>
+                <li>
+                  <strong>JavaScript</strong
+                  ><span>DOM, animations, form validation</span>
+                </li>
+                <li>
+                  <strong>Next.js &amp; TypeScript</strong
+                  ><span>Multi-tenant e-commerce project</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="skill-group reveal-up">
+              <div class="skill-group-head">
+                <svg class="icon"><use href="#i-tool" /></svg>
+                <h3>Development Tools</h3>
+              </div>
+              <ul class="skill-list">
+                <li>
+                  <strong>Git &amp; GitHub</strong
+                  ><span>Version control, team collaboration</span>
+                </li>
+                <li>
+                  <strong>Microsoft Excel</strong
+                  ><span>Payment tracking &amp; reconciliation at work</span>
+                </li>
+                <li>
+                  <strong>VS Code</strong
+                  ><span>Daily development environment</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================ PROJECTS ================================ -->
+      <section class="section section-alt" id="projects">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">Things I've built</p>
+            <h2 class="section-title">My <span>Projects</span></h2>
+          </header>
+
+          <div class="filters reveal" role="group" aria-label="Filter projects">
+            <button class="filter active" data-filter="all" aria-pressed="true">
+              All Projects
+            </button>
+            <button class="filter" data-filter="ai" aria-pressed="false">
+              Artificial Intelligence
+            </button>
+            <button class="filter" data-filter="ml" aria-pressed="false">
+              Machine Learning
+            </button>
+            <button class="filter" data-filter="data" aria-pressed="false">
+              Data Science
+            </button>
+            <button class="filter" data-filter="web" aria-pressed="false">
+              Web Development
+            </button>
+            <button class="filter" data-filter="uni" aria-pressed="false">
+              University Projects
+            </button>
+          </div>
+
+          <!-- Cards are rendered from the PROJECTS array in script.js -->
+          <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ================================ ACHIEVEMENTS ================================ -->
+      <section class="section" id="achievements">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">Milestones</p>
+            <h2 class="section-title">
+              Achievements &amp; <span>Certifications</span>
+            </h2>
+          </header>
+
+          <!-- Cards are rendered from the ACHIEVEMENTS array in script.js -->
+          <div class="achievements-grid" id="achievementsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ================================ CONTACT ================================ -->
+      <section class="section section-alt" id="contact">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="eyebrow">Let's talk</p>
+            <h2 class="section-title">Get in <span>Touch</span></h2>
+          </header>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal-left">
+              <p class="contact-lead">
+                I'm open to internships, graduate roles and technology
+                positions. Feel free to reach out.
+              </p>
+              <ul class="contact-list">
+                <li>
+                  <svg class="icon"><use href="#i-user" /></svg>
+                  <div><span>Full name</span>Thien Dan (Dan) Pham</div>
+                </li>
+                <li>
+                  <svg class="icon"><use href="#i-mail" /></svg>
+                  <div>
+                    <span>Email</span
+                    ><a href="mailto:phamthiendan.3949@gmail.com"
+                      >phamthiendan.3949@gmail.com</a
+                    >
+                  </div>
+                </li>
+                <li>
+                  <svg class="icon"><use href="#i-phone" /></svg>
+                  <div>
+                    <span>Phone</span
+                    ><a href="tel:+61468393949">0468 393 949</a>
+                  </div>
+                </li>
+                <li>
+                  <svg class="icon"><use href="#i-pin" /></svg>
+                  <div><span>Location</span>Stuart Park, Darwin, NT 0820</div>
+                </li>
+                <li data-profile-row="linkedin">
+                  <svg class="icon"><use href="#i-linkedin" /></svg>
+                  <div>
+                    <span>LinkedIn</span
+                    ><a
+                      href="#"
+                      target="_blank"
+                      rel="noopener"
+                      data-profile="linkedin"
+                      data-profile-text
+                      >LinkedIn profile</a
+                    >
+                  </div>
+                </li>
+                <li>
+                  <svg class="icon"><use href="#i-github" /></svg>
+                  <div>
+                    <span>GitHub</span
+                    ><a
+                      href="https://github.com/Dan172416"
+                      target="_blank"
+                      rel="noopener"
+                      data-profile="github"
+                      >github.com/Dan172416</a
+                    >
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <form class="contact-form reveal-right" id="contactForm" novalidate>
+              <div class="field">
+                <label for="cName">Name</label>
+                <input
+                  id="cName"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  minlength="2"
+                />
+                <small class="error" aria-live="polite"></small>
+              </div>
+              <div class="field">
+                <label for="cEmail">Email</label>
+                <input
+                  id="cEmail"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+                <small class="error" aria-live="polite"></small>
+              </div>
+              <div class="field full">
+                <label for="cSubject">Subject</label>
+                <input
+                  id="cSubject"
+                  name="subject"
+                  type="text"
+                  required
+                  minlength="3"
+                />
+                <small class="error" aria-live="polite"></small>
+              </div>
+              <div class="field full">
+                <label for="cMessage">Message</label>
+                <textarea
+                  id="cMessage"
+                  name="message"
+                  rows="6"
+                  required
+                  minlength="10"
+                ></textarea>
+                <small class="error" aria-live="polite"></small>
+              </div>
+              <div class="full form-footer">
+                <button type="submit" class="btn btn-primary">
+                  <svg class="icon"><use href="#i-send" /></svg>Send Message
+                </button>
+                <!-- No backend is connected: the form opens the visitor's email app with the message pre-filled -->
+                <p class="form-note" id="formNote">
+                  This form opens your email app with the message ready to send.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="year"></span> Thien Dan Pham. Built with HTML, CSS
+          &amp; JavaScript.
+        </p>
+        <ul class="socials socials-sm">
+          <li>
+            <a
+              href="https://github.com/Dan172416"
+              target="_blank"
+              rel="noopener"
+              aria-label="GitHub"
+              data-profile="github"
+              ><svg class="icon"><use href="#i-github" /></svg
+            ></a>
+          </li>
+          <li>
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              data-profile="linkedin"
+              ><svg class="icon"><use href="#i-linkedin" /></svg
+            ></a>
+          </li>
+          <li>
+            <a href="mailto:phamthiendan.3949@gmail.com" aria-label="Email"
+              ><svg class="icon"><use href="#i-mail" /></svg
+            ></a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+      <svg class="progress-ring" viewBox="0 0 48 48" aria-hidden="true">
+        <circle class="ring-track" cx="24" cy="24" r="22" />
+        <circle class="ring-fill" id="ringFill" cx="24" cy="24" r="22" />
+      </svg>
+      <svg class="icon"><use href="#i-arrow-up" /></svg>
+    </a>
+
+    <!-- Project details modal -->
+    <div
+      class="modal"
+      id="projectModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      hidden
+    >
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-box" role="document">
+        <button
+          class="modal-close"
+          data-close
+          aria-label="Close project details"
+        >
+          <svg class="icon"><use href="#i-close" /></svg>
+        </button>
+        <img class="modal-img" id="modalImg" src="" alt="" />
+        <div class="modal-body">
+          <p class="modal-cat" id="modalCat"></p>
+          <h3 id="modalTitle"></h3>
+          <p id="modalDesc"></p>
+          <ul class="modal-points" id="modalPoints"></ul>
+          <ul class="tech" id="modalTech"></ul>
+          <div class="modal-actions" id="modalActions"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js?v=3"></script>
+  </body>
+</html>

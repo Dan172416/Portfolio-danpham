@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1d2328" stroke-width="1"/></pattern></defs>
+  <rect width="640" height="400" fill="#101316"/><rect width="640" height="400" fill="url(#g)"/>
+  <g fill="none" stroke="#2ee88a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="60" y="110" width="34" height="34" rx="5" opacity="1"/>
+    <rect x="104" y="110" width="34" height="34" rx="5" opacity=".45"/>
+    <rect x="148" y="110" width="34" height="34" rx="5" opacity="1"/>
+    <rect x="192" y="110" width="34" height="34" rx="5" opacity=".45"/>
+    <rect x="236" y="110" width="34" height="34" rx="5" opacity="1"/>
+    <rect x="60" y="154" width="34" height="34" rx="5" opacity=".45"/>
+    <rect x="104" y="154" width="34" height="34" rx="5" opacity="1"/>
+    <rect x="148" y="154" width="34" height="34" rx="5" opacity=".45"/>
+    <rect x="192" y="154" width="34" height="34" rx="5" opacity="1"/>
+    <rect x="236" y="154" width="34" height="34" rx="5" opacity=".45"/>
+    <path d="M380 100 L520 120" opacity=".3"/>
+    <path d="M380 100 L520 175" opacity=".3"/>
+    <path d="M380 100 L520 230" opacity=".3"/>
+    <path d="M380 145 L520 120" opacity=".3"/>
+    <path d="M380 145 L520 175" opacity=".3"/>
+    <path d="M380 145 L520 230" opacity=".3"/>
+    <path d="M380 190 L520 120" opacity=".3"/>
+    <path d="M380 190 L520 175" opacity=".3"/>
+    <path d="M380 190 L520 230" opacity=".3"/>
+    <path d="M380 235 L520 120" opacity=".3"/>
+    <path d="M380 235 L520 175" opacity=".3"/>
+    <path d="M380 235 L520 230" opacity=".3"/>
+    <circle cx="380" cy="100" r="9" fill="#101316"/>
+    <circle cx="380" cy="145" r="9" fill="#101316"/>
+    <circle cx="380" cy="190" r="9" fill="#101316"/>
+    <circle cx="380" cy="235" r="9" fill="#101316"/>
+    <circle cx="520" cy="120" r="9" fill="#2ee88a"/>
+    <circle cx="520" cy="175" r="9" fill="#2ee88a"/>
+    <circle cx="520" cy="230" r="9" fill="#2ee88a"/>
+    <path d="M300 155h50m-10-8 10 8-10 8"/>
+  </g>
+  <text x="40" y="364" font-family="Poppins, Segoe UI, sans-serif" font-size="20" font-weight="600" fill="#f4f6f7">CIFAR-10 · PyTorch</text>
+</svg>
